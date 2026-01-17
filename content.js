@@ -7,7 +7,6 @@ document.addEventListener('contextmenu', (e) => {
    clickedElement = e.target;
  }
 });
-
 // Listen for the "fill" command from background.js
 chrome.runtime.onMessage.addListener((request) => {
  if (request.action === 'fill' && clickedElement) {
